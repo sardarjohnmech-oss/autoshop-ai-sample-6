@@ -1,0 +1,46 @@
+[debug] [2026-01-06T10:44:02.151Z] [Firebase Plugin] Activating Firebase extension.
+[debug] [2026-01-06T10:44:04.924Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2026-01-06T10:44:04.925Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-06T10:44:04.936Z] [Firebase Plugin] VSCode notification server listening on port 40001
+[info] [Firebase Plugin] Starting Data Connect toolkit (version 3.0.0) on port 50001
+[info] i  dataconnect: downloading dataconnect-emulator-3.0.0... {"metadata":{"emulator":{"name":"dataconnect"},"message":"downloading dataconnect-emulator-3.0.0..."}}
+[debug] [2026-01-06T10:44:05.991Z] >>> [apiv2][query] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-linux-amd64-v3.0.0 
+[debug] [2026-01-06T10:44:06.289Z] <<< [apiv2][status] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-linux-amd64-v3.0.0 200
+[debug] [2026-01-06T10:44:06.290Z] <<< [apiv2][body] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-linux-amd64-v3.0.0 [stream]
+[debug] [2026-01-06T10:44:07.846Z] I0106 10:44:07.824475     308 control.go:94] [/emulator/fdc-quickstart-web a3e0] UpdateResources(): done
+Main schema: sources: schema/schema.gql [2945B] 
+Connector "movie-connector": sources: movie-connector/mutations.gql [2673B] movie-connector/queries.gql [6315B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0106 10:44:07.824475     308 control.go:94] [/emulator/fdc-quickstart-web a3e0] UpdateResources(): done\nMain schema: sources: schema/schema.gql [2945B] \nConnector \"movie-connector\": sources: movie-connector/mutations.gql [2673B] movie-connector/queries.gql [6315B] \n"}}
+[debug] [2026-01-06T10:44:07.847Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2026-01-06T10:44:07.847Z] Ignoring unsupported arg: port {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: port"}}
+[debug] [2026-01-06T10:44:07.848Z] Starting Data Connect Emulator with command {"binary":"/home/user/.cache/firebase/emulators/dataconnect-emulator-3.0.0","args":["--logtostderr","-v=2","dev","--listen=localhost:50001","--config_dir=/home/user/autoshop-ai-sample-6/dataconnect","--enable_output_schema_extensions=true","--enable_output_generated_sdk=true"],"optionalArgs":["listen","config_dir","enable_output_schema_extensions","enable_output_generated_sdk"],"joinArgs":true,"shell":false,"port":9399} {"metadata":{"emulator":{"name":"dataconnect"},"message":"Starting Data Connect Emulator with command {\"binary\":\"/home/user/.cache/firebase/emulators/dataconnect-emulator-3.0.0\",\"args\":[\"--logtostderr\",\"-v=2\",\"dev\",\"--listen=localhost:50001\",\"--config_dir=/home/user/autoshop-ai-sample-6/dataconnect\",\"--enable_output_schema_extensions=true\",\"--enable_output_generated_sdk=true\"],\"optionalArgs\":[\"listen\",\"config_dir\",\"enable_output_schema_extensions\",\"enable_output_generated_sdk\"],\"joinArgs\":true,\"shell\":false,\"port\":9399}"}}
+[info] i  dataconnect: Data Connect Emulator logging to dataconnect-debug.log {"metadata":{"emulator":{"name":"dataconnect"},"message":"Data Connect Emulator logging to dataconnect-debug.log"}}
+[debug] [2026-01-06T10:44:07.861Z] I0106 10:44:07.861682     319 load.go:31] Reloading schema and connectors...
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0106 10:44:07.861682     319 load.go:31] Reloading schema and connectors...\n"}}
+[debug] [2026-01-06T10:44:07.900Z] I0106 10:44:07.900157     319 control.go:94] [/emulator/fdc-quickstart-web 33fb] UpdateResources(): done
+Main schema: sources: schema/schema.gql [2945B] 
+Connector "movie-connector": sources: movie-connector/mutations.gql [2673B] movie-connector/queries.gql [6315B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0106 10:44:07.900157     319 control.go:94] [/emulator/fdc-quickstart-web 33fb] UpdateResources(): done\nMain schema: sources: schema/schema.gql [2945B] \nConnector \"movie-connector\": sources: movie-connector/mutations.gql [2673B] movie-connector/queries.gql [6315B] \n"}}
+[debug] [2026-01-06T10:44:07.939Z] I0106 10:44:07.938825     319 codegen.go:80] [connector "movie-connector" javascriptSdk] Generating sources into "/home/user/autoshop-ai-sample-6/app/src/lib/dataconnect-sdk"
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0106 10:44:07.938825     319 codegen.go:80] [connector \"movie-connector\" javascriptSdk] Generating sources into \"/home/user/autoshop-ai-sample-6/app/src/lib/dataconnect-sdk\"\n"}}
+[debug] [2026-01-06T10:44:07.948Z] I0106 10:44:07.948017     319 collector.go:107] schema extensions wrote into "/home/user/autoshop-ai-sample-6/dataconnect/.dataconnect/schema"
+Generated sources: main/implicit.gql [2031B] main/input.gql [46794B] main/relation.gql [26964B] main/query.gql [8831B] main/mutation.gql [23905B] prelude.gql [73219B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0106 10:44:07.948017     319 collector.go:107] schema extensions wrote into \"/home/user/autoshop-ai-sample-6/dataconnect/.dataconnect/schema\"\nGenerated sources: main/implicit.gql [2031B] main/input.gql [46794B] main/relation.gql [26964B] main/query.gql [8831B] main/mutation.gql [23905B] prelude.gql [73219B] \n"}}
+[debug] [2026-01-06T10:44:07.948Z] I0106 10:44:07.948478     319 collector.go:107] connector "movie-connector" javascriptSdk wrote into "/home/user/autoshop-ai-sample-6/app/src/lib/dataconnect-sdk"
+Generated sources: esm/package.json [17B] .guides/config.json [236B] index.cjs.js [5867B] package.json [641B] README.md [59730B] .guides/usage.md [2111B] .guides/setup.md [580B] index.d.ts [13887B] esm/index.esm.js [5121B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0106 10:44:07.948478     319 collector.go:107] connector \"movie-connector\" javascriptSdk wrote into \"/home/user/autoshop-ai-sample-6/app/src/lib/dataconnect-sdk\"\nGenerated sources: esm/package.json [17B] .guides/config.json [236B] index.cjs.js [5867B] package.json [641B] README.md [59730B] .guides/usage.md [2111B] .guides/setup.md [580B] index.d.ts [13887B] esm/index.esm.js [5121B] \n"}}
+[debug] [2026-01-06T10:44:07.948Z] I0106 10:44:07.948597     319 installsdk.go:55] Package @movie/dataconnect is already installed. Skipping installation
+I0106 10:44:07.948621     319 load.go:109] Finished reloading
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0106 10:44:07.948597     319 installsdk.go:55] Package @movie/dataconnect is already installed. Skipping installation\nI0106 10:44:07.948621     319 load.go:109] Finished reloading\n"}}
+[debug] [2026-01-06T10:44:07.951Z] I0106 10:44:07.951418     319 dev.go:104] Listening on address (HTTP + gRPC): 127.0.0.1:50001
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0106 10:44:07.951418     319 dev.go:104] Listening on address (HTTP + gRPC): 127.0.0.1:50001\n"}}
+[debug] [2026-01-06T10:44:08.082Z] I0106 10:44:08.078682     319 engine.go:179] [/emulator/fdc-quickstart-web 33fb] ExecuteGraphqlRead IntrospectionQuery: succeeded. 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0106 10:44:08.078682     319 engine.go:179] [/emulator/fdc-quickstart-web 33fb] ExecuteGraphqlRead IntrospectionQuery: succeeded. \n"}}
+[debug] [2026-01-06T10:44:43.769Z] Running auto auth
+[debug] [2026-01-06T10:44:44.452Z] No OAuth tokens found
+[debug] [2026-01-06T10:44:44.453Z] [Firebase Plugin] User found:  sardarjohnmech@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2026-01-06T10:44:44.454Z] No OAuth tokens found
+[debug] [2026-01-06T10:44:44.456Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2026-01-06T10:44:45.606Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-01-06T10:44:45.606Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]

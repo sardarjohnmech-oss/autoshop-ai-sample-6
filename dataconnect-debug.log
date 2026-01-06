@@ -1,0 +1,13 @@
+I0106 10:44:07.861682     319 load.go:31] Reloading schema and connectors...
+I0106 10:44:07.900157     319 control.go:94] [/emulator/fdc-quickstart-web 33fb] UpdateResources(): done
+Main schema: sources: schema/schema.gql [2945B] 
+Connector "movie-connector": sources: movie-connector/mutations.gql [2673B] movie-connector/queries.gql [6315B] 
+I0106 10:44:07.938825     319 codegen.go:80] [connector "movie-connector" javascriptSdk] Generating sources into "/home/user/autoshop-ai-sample-6/app/src/lib/dataconnect-sdk"
+I0106 10:44:07.948017     319 collector.go:107] schema extensions wrote into "/home/user/autoshop-ai-sample-6/dataconnect/.dataconnect/schema"
+Generated sources: main/implicit.gql [2031B] main/input.gql [46794B] main/relation.gql [26964B] main/query.gql [8831B] main/mutation.gql [23905B] prelude.gql [73219B] 
+I0106 10:44:07.948478     319 collector.go:107] connector "movie-connector" javascriptSdk wrote into "/home/user/autoshop-ai-sample-6/app/src/lib/dataconnect-sdk"
+Generated sources: esm/package.json [17B] .guides/config.json [236B] index.cjs.js [5867B] package.json [641B] README.md [59730B] .guides/usage.md [2111B] .guides/setup.md [580B] index.d.ts [13887B] esm/index.esm.js [5121B] 
+I0106 10:44:07.948597     319 installsdk.go:55] Package @movie/dataconnect is already installed. Skipping installation
+I0106 10:44:07.948621     319 load.go:109] Finished reloading
+I0106 10:44:07.951418     319 dev.go:104] Listening on address (HTTP + gRPC): 127.0.0.1:50001
+I0106 10:44:08.078682     319 engine.go:179] [/emulator/fdc-quickstart-web 33fb] ExecuteGraphqlRead IntrospectionQuery: succeeded. 

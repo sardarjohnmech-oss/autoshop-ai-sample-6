@@ -1,0 +1,1 @@
+/nix/store/srs4igxw76i4rz8jzg2dyxs9l9rp2av7-postgresql-and-plugins-17.6/bin/postgres "-k" "/tmp/postgres"
